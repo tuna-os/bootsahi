@@ -1,5 +1,8 @@
 # Bootsahi
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`macos/`). This repository keeps its history.
+
 Bootsahi is the Apple Silicon (Asahi Linux) installer path for TunaOS-family
 bootc images — and anyone else's (Dakota, Bluefin, Bazzite). It is a
 macOS-driven install flow for M1/M2 Macs. The repository is
