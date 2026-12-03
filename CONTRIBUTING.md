@@ -1,5 +1,8 @@
 # Contributing to Bootsahi
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`macos/`). This repository keeps its history.
+
 This repo (`tuna-os/bootsahi`) is the Apple Silicon (Asahi Linux)
 install path for TunaOS-family bootc images. It has a macOS app (Bootsahi) and a
 bootstrap image. The first boot of that image runs

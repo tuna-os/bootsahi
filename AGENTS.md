@@ -1,5 +1,8 @@
 # AGENTS.md — agent guide for tuna-os/bootsahi
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`macos/`). This repository keeps its history.
+
 The **Apple Silicon install path** for TunaOS-family bootc images: a macOS
 SwiftUI app (Bootsahi) plus a minimal bootstrap payload whose first boot runs
 [fisherman](https://github.com/tuna-os/fisherman) to `bootc install`
